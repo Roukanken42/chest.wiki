@@ -1,6 +1,6 @@
 # Chest
 
-Chest is a extension to Chrome, that will let users quickly store currently inactive tabs and reopen them later.
+Chest is a extension to Chrome, that will let users quickly store currently unused tabs and reopen them later.
 
 ### Features Planned
 
