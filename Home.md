@@ -8,3 +8,7 @@ Chest is a extension to Chrome, that will let users quickly store currently unus
 * Manage stored tabs
 * Sync stored tabs between computers
 
+
+### Contact
+L. Ivan - kuko0411@gmail.com
+M. Forišek - michal.forisek@fmph.uniba.sk
