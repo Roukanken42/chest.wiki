@@ -11,4 +11,5 @@ Chest is a extension to Chrome, that will let users quickly store currently unus
 
 ### Contact
 L. Ivan - kuko0411@gmail.com
+
 M. Forišek - michal.forisek@fmph.uniba.sk
